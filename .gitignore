@@ -1,0 +1,26 @@
+# Hassas kimlik bilgileri (Token vb.)
+creds.py
+
+# Test çıktıları ve ekran görüntüleri
+*.jpg
+*.png
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Python ve Pytest önbellekleri
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Sanal ortamlar (Virtual Environments)
+venv/
+.venv/
+env/
+ENV/
+
+# IDE ayarları
+.vscode/
+.idea/
